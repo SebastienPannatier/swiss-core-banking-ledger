@@ -1,4 +1,4 @@
-package ch.sebastien.ledger.account;
+package ch.sebastien.swiss_core_ledger.account;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;

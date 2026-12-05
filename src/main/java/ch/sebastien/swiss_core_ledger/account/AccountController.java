@@ -1,4 +1,4 @@
-package ch.sebastien.ledger.account;
+package ch.sebastien.swiss_core_ledger.account;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;

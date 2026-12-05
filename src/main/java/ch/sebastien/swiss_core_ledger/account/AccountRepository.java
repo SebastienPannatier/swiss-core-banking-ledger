@@ -1,4 +1,4 @@
-package ch.sebastien.ledger.account;
+package ch.sebastien.swiss_core_ledger.account;
 
 import jakarta.persistence.LockModeType;
 import org.springframework.data.jpa.repository.JpaRepository;

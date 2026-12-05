@@ -1,4 +1,4 @@
-package ch.sebastien.ledger.common;
+package ch.sebastien.swiss_core_ledger.common;
 
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;

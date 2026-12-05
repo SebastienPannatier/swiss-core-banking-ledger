@@ -1,4 +1,4 @@
-package ch.sebastien.ledger.transaction;
+package ch.sebastien.swiss_core_ledger.transaction;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.List;

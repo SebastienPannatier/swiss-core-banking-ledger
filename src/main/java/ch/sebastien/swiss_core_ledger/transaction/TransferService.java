@@ -1,7 +1,7 @@
-package ch.sebastien.ledger.transaction;
+package ch.sebastien.swiss_core_ledger.transaction;
 
-import ch.sebastien.ledger.account.Account;
-import ch.sebastien.ledger.account.AccountRepository;
+import ch.sebastien.swiss_core_ledger.account.Account;
+import ch.sebastien.swiss_core_ledger.account.AccountRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

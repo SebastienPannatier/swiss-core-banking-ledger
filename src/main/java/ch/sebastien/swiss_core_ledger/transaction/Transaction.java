@@ -1,4 +1,4 @@
-package ch.sebastien.ledger.transaction;
+package ch.sebastien.swiss_core_ledger.transaction;
 
 import jakarta.persistence.*;
 import java.time.Instant;
