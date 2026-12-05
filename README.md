@@ -1,6 +1,6 @@
 # Swiss Core Banking Ledger
 
-![CI - Build & Integration Tests](https://github.com/<TON-PSEUDO-GITHUB>/swiss-core-ledger/actions/workflows/ci.yml/badge.svg)
+![CI - Build & Integration Tests](https://github.com/SebastienPannatier/swiss-core-ledger/actions/workflows/ci.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2-brightgreen)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue)
