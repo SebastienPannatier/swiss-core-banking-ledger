@@ -1,3 +1,15 @@
 spring:
   application:
     name: swiss-core-ledger
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ledger_db
+    username: ledger_user
+    password: ledger_password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
